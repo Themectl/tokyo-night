@@ -1,0 +1,32 @@
+#:schema https://raw.githubusercontent.com/Nico-Mayer/themectl/main/schemas/theme.schema.json
+
+[defaults]
+appearance = "dark"
+
+[defaults.zed]
+extensions = ["github.com/ssaunderss/zed-tokyo-night"]
+
+[variants.day]
+appearance = "light"
+wallpaper_sources = ["catppuccin/latte"]
+ghostty = { theme = "TokyoNight Day" }
+helix = { theme = "tokyonight_day" }
+zed = { theme = "Tokyo Night Light" }
+yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_day.toml" }
+eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_day.yml" }
+
+[variants.night]
+wallpaper_sources = ["catppuccin/mocha", "tokyo-night/storm"]
+ghostty = { theme = "TokyoNight" }
+helix = { theme = "tokyonight" }
+zed = { theme = "Tokyo Night" }
+yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_night.toml" }
+eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_night.yml" }
+
+[variants.storm]
+wallpaper_sources = ["catppuccin/mocha"]
+ghostty = { theme = "TokyoNight Storm" }
+helix = { theme = "tokyonight_storm" }
+zed = { theme = "Tokyo Night Storm" }
+yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_storm.toml" }
+eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_storm.yml" }

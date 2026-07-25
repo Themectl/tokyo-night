@@ -1,0 +1,23 @@
+# Delta theme for themectl — tokyo-night/day
+# Only theme-specific styling lives here; layout flags (side-by-side,
+# navigate, line-numbers, features) stay in the global [delta] block.
+[delta]
+    light = true
+    syntax-theme = GitHub
+
+    minus-style                   = syntax "#f0d3da"
+    minus-emph-style              = syntax "#e6b3c0"
+    plus-style                    = syntax "#cfe6d4"
+    plus-emph-style               = syntax "#b0d8ba"
+
+    line-numbers-minus-style      = "#f52a65"
+    line-numbers-plus-style       = "#587539"
+    line-numbers-zero-style       = "#848cb5"
+    line-numbers-left-style       = "#848cb5"
+    line-numbers-right-style      = "#848cb5"
+
+    file-style                    = "#3760bf"
+    hunk-header-style             = file line-number syntax
+    hunk-header-decoration-style  = "#2e7de9" box ul
+    hunk-header-line-number-style = "#2e7de9"
+    commit-decoration-style       = bold box ul "#2e7de9"
