@@ -1,0 +1,15 @@
+{
+  "name": "Tokyo Night",
+  "tab": {
+    "background": "#1A1B26FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#16161EFF",
+    "unfocusedBackground": "#13131AFF"
+  },
+  "window": {
+    "applicationTheme": "dark"
+  }
+}

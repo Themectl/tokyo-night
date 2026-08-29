@@ -1,0 +1,15 @@
+{
+  "name": "Tokyo Night Day",
+  "tab": {
+    "background": "#E1E2E7FF",
+    "showCloseButton": "always",
+    "unfocusedBackground": null
+  },
+  "tabRow": {
+    "background": "#D0D5E3FF",
+    "unfocusedBackground": "#C4C8DAFF"
+  },
+  "window": {
+    "applicationTheme": "light"
+  }
+}
