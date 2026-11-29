@@ -18,7 +18,8 @@ themectl install https://github.com/themectl/tokyo-night
 
 | integration | source |
 | --- | --- |
-| ghostty, helix, zed, vscode | theme name only |
+| ghostty, helix, vscode | theme name only |
+| zed | [ssaunderss/zed-tokyo-night](https://github.com/ssaunderss/zed-tokyo-night) |
 | eza, yazi | [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) extras |
 | rio | [rio-terminal-themes](https://github.com/raphamorim/rio-terminal-themes) |
 | windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes), tab and title bar colors bundled |
