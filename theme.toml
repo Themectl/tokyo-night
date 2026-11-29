@@ -16,7 +16,7 @@ ghostty = { theme = "TokyoNight Day" }
 helix = { theme = "tokyonight_day" }
 zed = { theme = "Tokyo Night Light" }
 vscode = { theme = "Tokyo Night Light" }
-yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_day.toml" }
+yazi = { source = "https://raw.githubusercontent.com/folke/tokyonight.nvim/d8e9ca64c0b8e574051f14bf1486ecd12b81de89/extras/yazi/tokyonight_day.toml" }
 eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_day.yml" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/tokyonight-day.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/TokyoNight%20Day.json" }
@@ -50,7 +50,7 @@ ghostty = { theme = "TokyoNight" }
 helix = { theme = "tokyonight" }
 zed = { theme = "Tokyo Night" }
 vscode = { theme = "Tokyo Night" }
-yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_night.toml" }
+yazi = { source = "https://raw.githubusercontent.com/folke/tokyonight.nvim/d8e9ca64c0b8e574051f14bf1486ecd12b81de89/extras/yazi/tokyonight_night.toml" }
 eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_night.yml" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/tokyonight.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/TokyoNight%20Night.json" }
@@ -84,7 +84,7 @@ ghostty = { theme = "TokyoNight Storm" }
 helix = { theme = "tokyonight_storm" }
 zed = { theme = "Tokyo Night Storm" }
 vscode = { theme = "Tokyo Night Storm" }
-yazi = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/yazi/tokyonight_storm.toml" }
+yazi = { source = "https://raw.githubusercontent.com/folke/tokyonight.nvim/d8e9ca64c0b8e574051f14bf1486ecd12b81de89/extras/yazi/tokyonight_storm.toml" }
 eza = { url = "https://github.com/folke/tokyonight.nvim/raw/refs/heads/main/extras/eza/tokyonight_storm.yml" }
 rio = { url = "https://github.com/raphamorim/rio-terminal-themes/raw/refs/heads/main/themes/tokyonight-storm.toml" }
 windows-terminal = { scheme_url = "https://raw.githubusercontent.com/mbadolato/iTerm2-Color-Schemes/refs/heads/master/windowsterminal/TokyoNight%20Storm.json" }
