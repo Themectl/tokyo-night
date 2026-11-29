@@ -4,7 +4,7 @@
 appearance = "dark"
 
 [defaults.zed]
-extensions = ["github.com/ssaunderss/zed-tokyo-night"]
+source = "https://raw.githubusercontent.com/ssaunderss/zed-tokyo-night/43d436251e5246647d3a0da0d710c04df9cd68f7/themes/tokyo-night.json"
 
 [defaults.vscode]
 extensions = ["enkia.tokyo-night"]
