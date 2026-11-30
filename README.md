@@ -22,7 +22,7 @@ themectl install https://github.com/themectl/tokyo-night
 | zed | [ssaunderss/zed-tokyo-night](https://github.com/ssaunderss/zed-tokyo-night) |
 | eza, yazi | [folke/tokyonight.nvim](https://github.com/folke/tokyonight.nvim) extras |
 | rio | [rio-terminal-themes](https://github.com/raphamorim/rio-terminal-themes) |
-| windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes), tab and title bar colors bundled |
+| windows-terminal | scheme from [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) |
 
 The folke `extras/windows_terminal` files start with a `#` comment line, which
 is not valid JSON, so the scheme comes from iTerm2-Color-Schemes instead.
