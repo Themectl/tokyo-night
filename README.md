@@ -10,9 +10,9 @@ themectl install https://github.com/themectl/tokyo-night
 
 | variant | appearance |
 | --- | --- |
-| `tokyo-night/night` | dark |
-| `tokyo-night/storm` | dark |
-| `tokyo-night/day` | light |
+| `tokyo-night:night` | dark |
+| `tokyo-night:storm` | dark |
+| `tokyo-night:day` | light |
 
 ## Integrations
 
